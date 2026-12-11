@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+node_modules/
+.cache/
+.venv/
+venv/
+*.sqlite
+*.db
+*.tif
+*.tiff
+ww2_map_demo_out/
+*_uv_grid.png
+test_roc_basemap.jpg
+GEMINI_TASK.md
+.DS_Store
+Thumbs.db

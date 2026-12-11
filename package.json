@@ -1,0 +1,11 @@
+{
+  "name": "ww2-military-map-maker",
+  "version": "7.5.0",
+  "description": "Reusable AI Agent Skill for publication-grade historical & NATO APP-6(E) / FM 1-02.2 military map making with custom basemap UV grid workflow, tactical curve spline solver, and zero-overlap layout enforcement.",
+  "private": true,
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@zaes/tactical-graphics": "^4.11.0",
+    "milsymbol": "^3.0.6"
+  }
+}
